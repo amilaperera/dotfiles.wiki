@@ -1,2 +1,2 @@
 second
-[[Home]]
+* [[Home]]
